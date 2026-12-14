@@ -1,4 +1,4 @@
-# 🔗 Delvate Short — URL Shortener Laravel
+# 🔗 URL Shortener Laravel
 
 [![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=flat-square&logo=laravel)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-8.3+-777BB4?style=flat-square&logo=php)](https://php.net)
@@ -67,5 +67,5 @@
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/DelvateJekky7540/delvate-short.git
-cd delvate-short
+git clone https://github.com/DelvateJekky7540/URL-Shortener
+cd url-shortener
